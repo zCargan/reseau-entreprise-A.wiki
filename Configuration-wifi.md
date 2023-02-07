@@ -10,5 +10,9 @@
 ![image](https://user-images.githubusercontent.com/62069633/217227491-e9d7aa65-9eba-46a1-aa6b-e46d933398c9.png)
 9. Installer inSSIDer et vérifier quels canaux ne sont pas utiliser où positionné notre wifi dessus
 ![image](https://user-images.githubusercontent.com/62069633/217230573-5783a893-5d81-4030-9093-9d6f7a3bd004.png)
-10. Retourner ensuite sur la page de configuration dans "réglage di wifi" -> "Canale et bande passante" et sélectionner un canal libre.
+10. Retourner ensuite sur la page de configuration dans "réglage di wifi" -> "Canal et bande passante" et sélectionner un canal libre.
 ![image](https://user-images.githubusercontent.com/62069633/217229270-a659f63e-5aee-4019-bc48-50c138f3b9cd.png)
+# Guide de connexion au réseau
+1. Dans la liste de wifi, sélectionner "réseau masqué"
+2. Entrer le nom du réseau (Academox-2.4)
+3. Entrer le mdp (YDrwgutMKLxQTxveWaLyhJ56Jmf2w9GM)
