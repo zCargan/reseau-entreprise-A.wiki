@@ -1,4 +1,4 @@
-# Nom:  AcademX
+# Nom:  AcademoX
 # Logo: 
 # Services  
 * IT
