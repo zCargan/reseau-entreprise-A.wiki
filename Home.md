@@ -6,7 +6,5 @@
 
 ## Description du projet
 
-##
- 
- Membres du groupe
+## Membres du groupe
 
