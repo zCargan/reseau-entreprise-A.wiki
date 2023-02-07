@@ -17,6 +17,6 @@ Voici le schéma de notre base de données:
 
 ### Lien du site
 
-[Cliquez ici :]()
+[Cliquez ici]()
 
 
