@@ -6,6 +6,6 @@
 5. Après ça le wifi que vous venez de créer remplacera le "Tenda".
 6. Connectez-vous au nouveau wifi et une page internet s'ouvrira (toujours 192.168.0.1) si se n'est pas le cas.
 7. Rentrez le mot de passe admin précédemment créer.
-8. Aller ensuite dans "réglage di wifi" -> "Wifi et mot de passe"
-
-8. Installer inssider et vérifier quels canaux sont pas utiliser pour positionné notre wifi dessus
+8. Aller ensuite dans "réglage di wifi" -> "Wifi et mot de passe" et cochez les deux cases "cacher"
+![image](https://user-images.githubusercontent.com/62069633/217227491-e9d7aa65-9eba-46a1-aa6b-e46d933398c9.png)
+9. Installer inSSIDer et vérifier quels canaux ne sont pas utiliser pour positionné notre wifi dessus
