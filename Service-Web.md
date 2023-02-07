@@ -5,8 +5,6 @@ Pour réaliser le service web, nous utiliserons les technologies suivantes:
 - Node JS express pour le backend,
 - PostgresSQl pour la base de données.
 
-# Setup du site web
-
 ## Frontend : 
 
 ### Etape de configuration :
