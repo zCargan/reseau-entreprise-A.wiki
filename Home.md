@@ -1,10 +1,11 @@
 # Réseau d'entreprise : Groupe A
 
 ## Academox:
- 
-![logo](https://user-images.githubusercontent.com/71372488/217240797-a7d969c7-3765-47c5-b6ba-f9ece0cfe1c1.png)
 
+![logo](https://user-images.githubusercontent.com/71372488/217275173-663221fc-c8b2-4d6d-8c25-33fc3073071e.svg)
 ## Description du projet
 
-## Membres du groupe
+##
+![logo](https://user-images.githubusercontent.com/71372488/217275173-663221fc-c8b2-4d6d-8c25-33fc3073071e.svg)
+ Membres du groupe
 
