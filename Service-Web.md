@@ -13,8 +13,8 @@ Pour réaliser le service web, nous utiliserons les technologies suivantes:
 - Créer une nouvelle appli vite avec : ```npm create vite@latest .```
 - Création dossiers adéquats ```(components, pages, assets, services, styles)```
 - Paquets installés : ```npm install -g sass``` et ```npm i react-router-dom```
-- Npm install
-- Pour le lancer => npm run dev
+- Télécharger tout les dépendances avec: ```npm install``` 
+- Pour le lancer => ```npm run dev``` 
 
 ## Backend :
 
