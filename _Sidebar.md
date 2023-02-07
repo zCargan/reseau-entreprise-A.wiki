@@ -35,11 +35,11 @@
 
    - [Technologies Web:](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#technologies-web)
    - [Frontend :](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#frontend-)
-   * [Etape de configuration :](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#etape-de-configuration-)
+   1) [Etape de configuration :](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#etape-de-configuration-)
    - [Backend :](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#backend-)
-   * [Schéma de la DB:](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#sch%C3%A9ma-de-la-db)
-   * [Architecture pour le Web](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#architecture-pour-le-web)
-   * [Lien du site](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#lien-du-site)
+   1) [Schéma de la DB:](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#sch%C3%A9ma-de-la-db)
+   2) [Architecture pour le Web](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#architecture-pour-le-web)
+   3) [Lien du site](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#lien-du-site)
 
 
 8) [Sécurité](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9)
