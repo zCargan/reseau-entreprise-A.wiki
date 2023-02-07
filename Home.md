@@ -8,3 +8,22 @@
 
 ## Membres du groupe
 
+Nom | Classe| 
+:-: | :-: | 
+AROUS	Ikram | 3TL1 |
+BELLAALI	Abderrachid | 3TL1 |
+BLERVAQUE	Thomas | 3TL1 |
+BOULANGER-FLÉMAL	Jarod | 3TL1 |
+CARLIER	Logan | 3TL1 |
+FALLA	Grégory | 3TL1 |
+GEONET	Antoine | 3TL1 |
+GODEFROID	Mehdi | 3TL2 |
+GUIOT	Louis | 3TL1 |
+HAKIZIMANA	Aymar Davy | 3TL2 |
+HOLSTERS	Morgan |3TL2 |
+MAISIN	Edouard | 3TL2 |
+MARTO	Raphaël | 3TL2 |
+PARFONDRY	Mickaël | 3TL2 |
+POURBAIX	Michaël | 3TL2 |
+SANCKE SQUELIN	Nathan | 3TL2 |
+TIAKO NGOUADJE	Cardin Patson | 3TL1 |
