@@ -9,3 +9,5 @@ câble blanc - internet connecté au routeur cisco
 Double alimentation de 800 W pour la redondance, on reçoit une notification, en cas de panne switch automatiquement sur l'autre.
 
 Le routeur cisco isole du réseau de l’Ephec.
+
+![image]()
