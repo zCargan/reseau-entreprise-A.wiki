@@ -27,7 +27,7 @@ Pour réaliser le service web, nous utiliserons les technologies suivantes:
 * Modifier le fichier package.json (rajouter commandes de scripts pour lancer l'application)
 * Création des dossiers adéquats (routes, controllers, database, scripts)
 * Installation des dépendances: ```npm install```  
-* Pour le lancer => npm run dev
+* Pour le lancer => ```npm run dev``` 
 
 
 ### Schéma de la DB:
