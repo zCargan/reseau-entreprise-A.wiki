@@ -1,0 +1,11 @@
+
+# Guide d'installation du routeur wifi AC21 dual band
+1. Brancher la box et allumer la box
+2. Un wifi nommé "Tenda" apparaitra, connectez-vous dessus et une page web de configuration apparaitra (si pas aller rentrer l'adresse ip 192.168.0.1 dans votre navigateur). 
+4. Configurer le wifi avec le nom du wifi, un mot de passe pour vous y connecter et un mot de passe administrateur.
+5. Après ça le wifi que vous venez de créer remplacera le "Tenda".
+6. Connectez-vous au nouveau wifi et une page internet s'ouvrira (toujours 192.168.0.1) si se n'est pas le cas.
+7. Rentrez le mot de passe admin précédemment créer.
+8. Aller ensuite dans "réglage di wifi" -> "Wifi et mot de passe"
+
+8. Installer inssider et vérifier quels canaux sont pas utiliser pour positionné notre wifi dessus
