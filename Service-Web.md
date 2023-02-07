@@ -21,12 +21,12 @@ Pour réaliser le service web, nous utiliserons les technologies suivantes:
 * En console (dans le dossier ```webApp/Server```):
 * Créer le fichier ```server.js```-> lancer le server
 * Installer les paquets suivants : 
-- Express: ```npm install express```,
-- Nodemon:```npm install -g nodemon``` (restart le server à chaque changement), 
-- Cors
+1. Express: ```npm install express```,
+2. Nodemon:```npm install -g nodemon``` (restart le server à chaque changement), 
+3. Cors
 * Modifier le fichier package.json (rajouter commandes de scripts pour lancer l'application)
-* Création des dossiers adéquats (routes, controllers, database, scripts)v
-* Npm install
+* Création des dossiers adéquats (routes, controllers, database, scripts)
+* Installation des dépendances: ```npm install```  
 * Pour le lancer => npm run dev
 
 
