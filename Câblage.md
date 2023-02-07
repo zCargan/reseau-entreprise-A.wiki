@@ -12,5 +12,5 @@ Le routeur cisco isole du réseau de l’Ephec.
 
 
 [![Image](https://i.goopics.net/rojqkp.jpg)](https://goopics.net/i/rojqkp)
-[![Image](https://i.goopics.net/3rdet3.jpg)](https://goopics.net/i/3rdet3)
+[![Image](https://i.goopics.net/tfpiga.jpg)](https://goopics.net/i/tfpiga)
 [![Image](https://i.goopics.net/suhytp.jpg)](https://goopics.net/i/suhytp)
