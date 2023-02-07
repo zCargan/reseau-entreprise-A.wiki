@@ -6,6 +6,6 @@
 ## Description du projet
 
 ##
-![logo](https://user-images.githubusercontent.com/71372488/217275173-663221fc-c8b2-4d6d-8c25-33fc3073071e.svg)
+ 
  Membres du groupe
 
