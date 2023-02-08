@@ -10,4 +10,5 @@
 
 # Glue Record
 
-![image](https://user-images.githubusercontent.com/64147824/217556914-38c20ad9-9d16-4f9c-9b92-b939416f9078.png)
+![image](https://user-images.githubusercontent.com/64147824/217580937-7db6427f-3409-4c6b-83c2-172459fa35ce.png)
+
