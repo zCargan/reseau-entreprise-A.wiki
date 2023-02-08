@@ -1,4 +1,4 @@
-Fichier named.conf
+# Fichier named.conf
 
 // Please read /usr/share/doc/bind9/README.Debian.gz for information on the 
 // structure of BIND configuration files in Debian, *BEFORE* you customize 
@@ -30,7 +30,7 @@ zone "academox.com" IN {
         //allow-update {};
 };
 
-Fichier db.academox
+# Fichier db.academox
 
 $ORIGIN academox.com.
 $TTL 604800
@@ -62,3 +62,8 @@ ns      IN      A       10.0.100.7
 
 mail    IN      A       10.0.100.5
 www     IN      A       10.0.100.6
+
+# Glue Record
+
+academox         IN       NS          ns.academox.com
+ns.academox      IN       A           10.0.100.7
