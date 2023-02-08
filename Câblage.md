@@ -1,10 +1,10 @@
 # Explication du câblage 
 
-câble vert  - one, connectivité avec le routeur cisco Wan 
-câble jaune - vlan ilo configuration du bios des serveurs à distance 
-câble bleu - Lan 
-câble rouge - vlan management 
-câble blanc - internet connecté au routeur cisco
+câble vert  - WAN, connectivité avec le routeur cisco Wan <br>
+câble jaune - vlan ilo configuration du bios des serveurs à distance <br>
+câble bleu - Lan <br>
+câble rouge - vlan management <br>
+câble blanc - internet connecté au routeur cisco <br>
 
 Double alimentation de 800 W pour la redondance, on reçoit une notification, en cas de panne switch automatiquement sur l'autre.
 
