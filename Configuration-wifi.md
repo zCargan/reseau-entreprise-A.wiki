@@ -15,4 +15,4 @@
 # Guide de connexion au réseau
 1. Dans la liste de wifi, sélectionner "réseau masqué"
 2. Entrer le nom du réseau (Academox-2.4)
-3. Entrer le mdp (YDrwgutMKLxQTxveWaLyhJ56Jmf2w9GM)
+3. Entrer le mdp 
