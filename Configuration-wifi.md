@@ -14,5 +14,5 @@
 ![image](https://user-images.githubusercontent.com/62069633/217229270-a659f63e-5aee-4019-bc48-50c138f3b9cd.png)
 # Guide de connexion au réseau
 1. Dans la liste de wifi, sélectionner "réseau masqué"
-2. Entrer le nom du réseau (Academox-2.4)
-3. Entrer le mdp 
+2. Entrer le SSID du réseau (voire doc)
+3. Entrer le mdp (voir doc)
