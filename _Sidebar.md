@@ -42,7 +42,9 @@
    3) [Lien du site](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#lien-du-site)
 8)  [Service Mail](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Mail)
 
-9) [Sécurité](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9)
+9) [Service DNS](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-DNS)
+
+10) [Sécurité](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9)
 
    - [Firewall](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9#firewall)
    * [Instalation](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9#instalation)
