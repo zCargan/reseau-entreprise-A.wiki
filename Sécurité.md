@@ -26,3 +26,22 @@
 9. créer un certificat dans wizard open vpn / add certificat  
 cochez tout dans wizard open vpn / firewall rules
 10. récupérer clé ssh system /certificate manager
+
+# Injection XSS
+Vulnérabilité de sécurité qui permet à un attaquant d'injecter de code malveillant dans une page web visitée par un utilisateur.
+
+Protection ?
+
+# CORS
+Méthode utilisée par les navigateurs pour déterminer si une requête HTTP peut être effectuée entre deux domaines différents.
+CORS est un mécanisme de sécurité qui permet aux serveurs web de déterminer si une requête provenant d'un autre domaine peut être autorisée ou non.
+
+# Le Cross-Site Request Forgery (CSRF):
+C'est une attaque informatique qui vise à forcer un utilisateur à exécuter une action malveillante en imitant une requête légitime d'un utilisateur authentifié.
+
+Protection ?
+
+# Request limiter 
+Mécanisme utilisé pour contrôler le nombre de requêtes ou d'actions effectuées sur un système ou une application dans une période.
+Il peut être utilisé pour prévenir les défaillances de surcharge, la défense contre les attaques DDoS et pour garantir une utilisation raisonnable des ressources.
+
