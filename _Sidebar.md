@@ -40,9 +40,9 @@
    1) [Schéma de la DB:](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#sch%C3%A9ma-de-la-db)
    2) [Architecture pour le Web](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#architecture-pour-le-web)
    3) [Lien du site](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#lien-du-site)
+8)  [Service Mail](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Mail)
 
-
-8) [Sécurité](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9)
+9) [Sécurité](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9)
 
    - [Firewall](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9#firewall)
    * [Instalation](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9#instalation)
