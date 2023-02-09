@@ -16,19 +16,14 @@ Mettre la gateway.
 
 ![4](https://user-images.githubusercontent.com/64147824/217789392-e7d1e80e-6c23-429f-8c83-2e6f8d3701c3.png)
 
+Nous avons ajouté un second disque virtuel dédié au partage.
+
 ![1](https://user-images.githubusercontent.com/64147824/217788881-eeb4b58a-086a-4eda-ad78-d0e533d406fd.png)
 
-Création du conteneur
-Installation de TrueNAS
-Ajout du disk pour le partage
 
 ![2](https://user-images.githubusercontent.com/64147824/217788958-d92f73f6-fd14-4ff2-8232-d5b434e9c38c.png)
 
-
-
-Setup de la default gateway
-
-Setup de l'ip sur lequel nous allons booter
+Nous nous sommes connectés à l'interface web à l'interface web pour pouvoir configurer le service.
 
 ![6](https://user-images.githubusercontent.com/64147824/217789796-45ab5003-1c93-4b6d-9e9e-d4ad08d5508e.png)
 
