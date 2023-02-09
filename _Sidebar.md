@@ -55,7 +55,7 @@
    2) [Firewall interne](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9#firewall-interne)
 # [12. Rapport journalier]()
 - [Lundi : 06/02/2023]()
-- [Mardi : 07/02/2023]()
+- [Mardi : 07/02/2023](https://github.com/zCargan/reseau-entreprise-A/files/10702367/07_02_2023_groupe_A.pdf)
 - [Mercredi : 08/02/2023]()
 - [Jeudi : 09/02/2023]()
 - [Vendredi : 10/02/2023]()
