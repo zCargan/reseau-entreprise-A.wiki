@@ -5,8 +5,13 @@ Nous avons choisi `TrueNAS` pour la gestionnaire de fichier sur le réseau.
 ![image](https://user-images.githubusercontent.com/92374656/217805114-7d4491f9-4626-4977-94c3-c299be277607.png)
 L'installation est plus-tôt classique à la différence ou l'adresse de la machine et la gateway doivent être introduite.
 
-Mettre l'adresse du serveur.
+
 ![3](https://user-images.githubusercontent.com/64147824/217789015-18482408-893b-4abb-bea7-719027cacbd0.png)
+
+Mettre l'adresse du serveur.
+
+![5](https://user-images.githubusercontent.com/64147824/217789723-860185ab-117b-40a5-9c6d-2382bc7840c6.png)
+
 Mettre la gateway.
 
 ![4](https://user-images.githubusercontent.com/64147824/217789392-e7d1e80e-6c23-429f-8c83-2e6f8d3701c3.png)
@@ -22,8 +27,6 @@ Ajout du disk pour le partage
 
 
 Setup de la default gateway
-
-![5](https://user-images.githubusercontent.com/64147824/217789723-860185ab-117b-40a5-9c6d-2382bc7840c6.png)
 
 Setup de l'ip sur lequel nous allons booter
 
