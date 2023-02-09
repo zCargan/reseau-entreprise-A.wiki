@@ -62,6 +62,8 @@ Création d’un nouvel utilisateur
 
 Donne la permission de pouvoir lire et écrire dans le Pool créé précédemment
 
+Pour se connecter au serveur, ajouter le dans Windows avec l'explorateur de fichier.
+
 ![13](https://user-images.githubusercontent.com/64147824/217790565-358c5a14-6f0c-4fb1-86d0-50e243821003.png)
 
 ![14](https://user-images.githubusercontent.com/64147824/217790605-c6d5c4c0-d2e1-4bd3-9545-525b589a8a62.png)
