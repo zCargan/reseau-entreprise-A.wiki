@@ -45,3 +45,4 @@ Protection ?
 Mécanisme utilisé pour contrôler le nombre de requêtes ou d'actions effectuées sur un système ou une application dans une période.
 Il peut être utilisé pour prévenir les défaillances de surcharge, la défense contre les attaques DDoS et pour garantir une utilisation raisonnable des ressources.
 
+# 
