@@ -32,16 +32,12 @@ Création d'un pool pour pouvoir utiliser le disk
 
 ![7](https://user-images.githubusercontent.com/64147824/217790216-786cc5e2-7a5d-41f4-87b8-f6d69314fd26.png)
 
-
-![8](https://user-images.githubusercontent.com/64147824/217790310-ecd2307a-90f1-4646-94f6-3e97a0e1b144.png)
-
 Selection du disk et du layout
 
 Pour la création du disk il faut selectionner ADD VDEV
 
-![9](https://user-images.githubusercontent.com/64147824/217790369-37e0a678-9041-4d09-887d-296dbc4b36dc.png)
+![8](https://user-images.githubusercontent.com/64147824/217790310-ecd2307a-90f1-4646-94f6-3e97a0e1b144.png)
 
-![10](https://user-images.githubusercontent.com/64147824/217790429-a7fd8ef6-7d6c-4588-b7cd-661e7c300738.png)
 
 Création partage 
 
@@ -53,14 +49,20 @@ Selection du pool précédemment créé
 
 Activation du service
 
+![9](https://user-images.githubusercontent.com/64147824/217790369-37e0a678-9041-4d09-887d-296dbc4b36dc.png)
+
+
+![10](https://user-images.githubusercontent.com/64147824/217790429-a7fd8ef6-7d6c-4588-b7cd-661e7c300738.png)
+
+
 
 ![11](https://user-images.githubusercontent.com/64147824/217790489-52254c8c-fbac-4193-a269-8f1ba50c8a89.png)
-
-![12](https://user-images.githubusercontent.com/64147824/217790523-d0d4f1f3-045a-4456-9226-e17f5c0368d6.png)
 
 Création d’un nouvel utilisateur
 
 Donne la permission de pouvoir lire et écrire dans le Pool créé précédemment
+
+![12](https://user-images.githubusercontent.com/64147824/217790523-d0d4f1f3-045a-4456-9226-e17f5c0368d6.png)
 
 Pour se connecter au serveur, ajouter le dans Windows avec l'explorateur de fichier.
 
