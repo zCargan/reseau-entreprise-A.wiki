@@ -2,6 +2,20 @@
 
 ![image](https://user-images.githubusercontent.com/64147824/217556373-03f56320-8ffc-401a-aaac-44cf220e4bdd.png)
 
+* listen-on-v6 { any };
+
+écoute des ipv6
+
+* listen-on port 53 { any };
+
+écoute sur tous les ports
+
+* allow-recursion {none;};
+
+empeche la recursion car ce n'est pas le résolveur
+
+* recursion no;
+
 
 # Fichier db.academox
 
