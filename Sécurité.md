@@ -7,13 +7,20 @@
 6. lui mettre une ip 10.0.90.1/24
 
 # Firewall
-## Instalation
+
+## mise en place du side2side ( connection entre les deux firewall )
+
+Premierement il faut créer un tunnel layer 2 entre les 2 firewall
+
+photo firewall 2
+
+photo firewall 1
+
+Mise en place du tunnel layer 3 dans le tunnel layer 3
 
 
 
 
-
-## Règles 
 ### Firewall externe
 1. Accepte seulement les requête de l'extérieur vers la DMZ1 (10.x.100.8, 10.x.100.5, 10.x.100.5, 10.x.100.8)
 ![image](https://user-images.githubusercontent.com/92374656/217858233-f897a873-3f88-4c55-bd6c-1c179738d542.png)
