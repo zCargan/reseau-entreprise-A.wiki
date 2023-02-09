@@ -14,7 +14,7 @@
 
    - [Explication du câblage](https://github.com/zCargan/reseau-entreprise-A/wiki/C%C3%A2blage#explication-du-c%C3%A2blage)
 
-# [4.Documentation configuration iL0](https://github.com/zCargan/reseau-entreprise-A/wiki/Documentation-configuration-iL0)
+# [4.Documentation du config iL0](https://github.com/zCargan/reseau-entreprise-A/wiki/Documentation-configuration-iL0)
 
    - [Configuration iL0](https://github.com/zCargan/reseau-entreprise-A/wiki/Documentation-configuration-iL0#configuration-il0)
    - [Création d'unité logique](https://github.com/zCargan/reseau-entreprise-A/wiki/Documentation-configuration-iL0#cr%C3%A9ation-dunit%C3%A9-logique)
