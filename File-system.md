@@ -1,18 +1,25 @@
 # TrueNAS
 Nous avons choisi `TrueNAS` pour la gestionnaire de fichier sur le réseau.
 `TrueNAS` permet de créer des serveurs de fichier dans plusieurs protocoles comme appletalk, iSCSI,... nous avons choissi SMB pour le protocole.  
+# installation
+![image](https://user-images.githubusercontent.com/92374656/217805114-7d4491f9-4626-4977-94c3-c299be277607.png)
+L'installation est plus-tôt classique à la différence ou l'adresse de la machine et la gateway doivent être introduite.
 
+Mettre l'adresse du serveur.
+![3](https://user-images.githubusercontent.com/64147824/217789015-18482408-893b-4abb-bea7-719027cacbd0.png)
+Mettre la gateway.
+
+![4](https://user-images.githubusercontent.com/64147824/217789392-e7d1e80e-6c23-429f-8c83-2e6f8d3701c3.png)
 
 ![1](https://user-images.githubusercontent.com/64147824/217788881-eeb4b58a-086a-4eda-ad78-d0e533d406fd.png)
+
 Création du conteneur
 Installation de TrueNAS
 Ajout du disk pour le partage
 
 ![2](https://user-images.githubusercontent.com/64147824/217788958-d92f73f6-fd14-4ff2-8232-d5b434e9c38c.png)
 
-![3](https://user-images.githubusercontent.com/64147824/217789015-18482408-893b-4abb-bea7-719027cacbd0.png)
 
-![4](https://user-images.githubusercontent.com/64147824/217789392-e7d1e80e-6c23-429f-8c83-2e6f8d3701c3.png)
 
 Setup de la default gateway
 
