@@ -1,55 +1,61 @@
-1) [Home](https://github.com/zCargan/reseau-entreprise-A/wiki)
+# [1.Home](https://github.com/zCargan/reseau-entreprise-A/wiki)
 
    - [Réseau d'entreprise : Groupe A](https://github.com/zCargan/reseau-entreprise-A/wiki#r%C3%A9seau-dentreprise--groupe-a)
-   - [Academox:](https://github.com/zCargan/reseau-entreprise-A/wiki#academox)
+   - [Academox](https://github.com/zCargan/reseau-entreprise-A/wiki#academox)
    - [Description du projet](https://github.com/zCargan/reseau-entreprise-A/wiki#description-du-projet)
    - [Membres du groupe](https://github.com/zCargan/reseau-entreprise-A/wiki#membres-du-groupe)
 
-2) [Configuration du wifi](https://github.com/zCargan/reseau-entreprise-A/wiki/Configuration-wifi)
+# [2.Configuration du wifi](https://github.com/zCargan/reseau-entreprise-A/wiki/Configuration-wifi)
 
    - [Guide d'installation du routeur wifi AC21 dual band](https://github.com/zCargan/reseau-entreprise-A/wiki/Configuration-wifi#guide-dinstallation-du-routeur-wifi-ac21-dual-band)
    - [Guide de connexion au réseau](https://github.com/zCargan/reseau-entreprise-A/wiki/Configuration-wifi#guide-de-connexion-au-r%C3%A9seau)
 
-3) [Câblage](https://github.com/zCargan/reseau-entreprise-A/wiki/C%C3%A2blage)
+# [3.Câblage](https://github.com/zCargan/reseau-entreprise-A/wiki/C%C3%A2blage)
 
    - [Explication du câblage](https://github.com/zCargan/reseau-entreprise-A/wiki/C%C3%A2blage#explication-du-c%C3%A2blage)
 
-4) [Documentation configuration iL0](https://github.com/zCargan/reseau-entreprise-A/wiki/Documentation-configuration-iL0)
+# [4.Documentation configuration iL0](https://github.com/zCargan/reseau-entreprise-A/wiki/Documentation-configuration-iL0)
 
    - [Configuration iL0](https://github.com/zCargan/reseau-entreprise-A/wiki/Documentation-configuration-iL0#configuration-il0)
    - [Création d'unité logique](https://github.com/zCargan/reseau-entreprise-A/wiki/Documentation-configuration-iL0#cr%C3%A9ation-dunit%C3%A9-logique)
    - [Création d'un nouveau module RAID](https://github.com/zCargan/reseau-entreprise-A/wiki/Documentation-configuration-iL0#cr%C3%A9ation-dun-nouveau-module-raid)
 
-5) [Présentation entreprise](https://github.com/zCargan/reseau-entreprise-A/wiki/Pr%C3%A9sentation-entreprise)
+# [5.Présentation d'entreprise](https://github.com/zCargan/reseau-entreprise-A/wiki/Pr%C3%A9sentation-entreprise)
 
    - [Nom: AcademoX](https://github.com/zCargan/reseau-entreprise-A/wiki/Pr%C3%A9sentation-entreprise#nom--academox)
    - [Logo](https://github.com/zCargan/reseau-entreprise-A/wiki/Pr%C3%A9sentation-entreprise#logo)
    - [Services](https://github.com/zCargan/reseau-entreprise-A/wiki/Pr%C3%A9sentation-entreprise#services)
 
-6) [Schémas réseau](https://github.com/zCargan/reseau-entreprise-A/wiki/Sch%C3%A9mas-r%C3%A9seau)
+# [6.Schémas réseau](https://github.com/zCargan/reseau-entreprise-A/wiki/Sch%C3%A9mas-r%C3%A9seau)
 
    - [Schéma logique](https://github.com/zCargan/reseau-entreprise-A/wiki/Sch%C3%A9mas-r%C3%A9seau#sch%C3%A9ma-logique)
    - [Schéma physique](https://github.com/zCargan/reseau-entreprise-A/wiki/Sch%C3%A9mas-r%C3%A9seau#sch%C3%A9ma-physique) 
 
-7) [Service Web](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web)
+# [7.Service Web](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web)
 
-   - [Technologies Web:](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#technologies-web)
-   - [Frontend :](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#frontend-)
-   1) [Etape de configuration :](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#etape-de-configuration-)
-   - [Backend :](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#backend-)
-   1) [Schéma de la DB:](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#sch%C3%A9ma-de-la-db)
-   2) [Architecture pour le Web](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#architecture-pour-le-web)
-   3) [Lien du site](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#lien-du-site)
-8)  [Service Mail](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Mail)
+   - [Technologies du site Web](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#technologies-web)
+   1) [Etape de configuration](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#etape-de-configuration-)
+   - [Frontend ](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#frontend-)
+   - [Backend](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#backend-) <br>
+   i. [Schéma de la DB](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#sch%C3%A9ma-de-la-db)<br>
+   ii. [Architecture pour le Web](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#architecture-pour-le-web)<br>
+   iii. [Lien du site](http://academox.com)
+# [8.Service Mail](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Mail)
 
-9) [Service DNS](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-DNS)
+# [9. Service DNS](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-DNS)
 
-10) [Documentation File system](https://github.com/zCargan/reseau-entreprise-A/wiki/File-system)
+# [10. Documentation File system](https://github.com/zCargan/reseau-entreprise-A/wiki/File-system)
 
-11) [Sécurité](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9)
+# [11. Sécurité](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9)
 
-   - [Firewall](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9#firewall)
-   * [Instalation](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9#instalation)
+   * [Firewall](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9#firewall)
+   * [Installation](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9#instalation)
    * [Règles](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9#r%C3%A8gles)
    1) [Firewall externe](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9#firewall-externe)
    2) [Firewall interne](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9#firewall-interne)
+# [12. Rapport journalier]()
+- [Lundi : 06/02/2023]()
+- [Mardi : 07/02/2023]()
+- [Mercredi : 08/02/2023]()
+- [Jeudi : 09/02/2023]()
+- [Vendredi : 10/02/2023]()
