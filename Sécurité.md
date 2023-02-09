@@ -12,11 +12,19 @@
 
 Premierement il faut créer un tunnel layer 2 entre les 2 firewall
 
-photo firewall 2
+firewall 2
 
-photo firewall 1
+![image](https://user-images.githubusercontent.com/64147824/217884320-f18ecaa4-ed4e-4456-ac90-a4da433dc304.png)
 
-Mise en place du tunnel layer 3 dans le tunnel layer 3
+firewall 1
+
+![image](https://user-images.githubusercontent.com/64147824/217884477-b4845d1a-7d79-4876-ad86-399e4f76d4ef.png)
+
+Mise en place du tunnel layer 3 dans le tunnel layer 2
+
+
+
+
 
 
 
