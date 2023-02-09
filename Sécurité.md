@@ -16,8 +16,12 @@
 ## Règles 
 ### Firewall externe
 1. Accepte seulement les requête de l'extérieur vers la DMZ1 (10.x.100.8, 10.x.100.5, 10.x.100.5, 10.x.100.8)
+![image](https://user-images.githubusercontent.com/92374656/217858233-f897a873-3f88-4c55-bd6c-1c179738d542.png)
+
 ### Firewall interne
 1. N'accepte aucune requête de l'extérieur sauf 10.x.100.6(web) vers 10.x.100.8 (db web)
+![image](https://user-images.githubusercontent.com/92374656/217858486-179f26e5-9f29-456a-9c44-8203230843bd.png)
+
 # VPN
 ##conf
 7. server -> config -> edit -> vpn 10.0.89.0 /24
