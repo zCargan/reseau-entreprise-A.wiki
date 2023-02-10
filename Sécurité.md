@@ -46,6 +46,9 @@ Mise en place du tunnel layer 3 dans le tunnel layer 2
 cochez tout dans wizard open vpn / firewall rules<br>
 11. récupérer clé ssh system /certificate manager<br>
 
+# Sécurité Web
+
+
 # Injection XSS
 Vulnérabilité de sécurité qui permet à un attaquant d'injecter de code malveillant dans une page web visitée par un utilisateur.
 
@@ -57,8 +60,6 @@ CORS est un mécanisme de sécurité qui permet aux serveurs web de déterminer 
 
 # Le Cross-Site Request Forgery (CSRF):
 C'est une attaque informatique qui vise à forcer un utilisateur à exécuter une action malveillante en imitant une requête légitime d'un utilisateur authentifié.
-
-Protection ?
 
 # Request limiter 
 Mécanisme utilisé pour contrôler le nombre de requêtes ou d'actions effectuées sur un système ou une application dans une période.
