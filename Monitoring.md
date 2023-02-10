@@ -47,3 +47,20 @@ docker-compose up -d
 ![Capture d’écran du 2023-01-07 13-33-49](https://user-images.githubusercontent.com/92374656/211150928-5fe3d887-523d-4b8a-9062-d7c09e6bd32f.png)  
 Une fois tout ceci fait, nous allons sur l'interface web de la machine (http://10.128.3.21:8000/). Contrairement à la façon de le faire à la main, ici, nous devons juste configurer l'utilisateur.  
 ![Capture d’écran du 2023-01-07 13-24-31](https://user-images.githubusercontent.com/92374656/211150934-5e2d2a78-acb6-40e7-9e07-6353ecc58609.png)  
+
+## Ajouter une machine à monitorer
+
+Pour ce faire, sur l'interface de LibreNMS, aller dans devices -> add device
+
+
+![image](https://user-images.githubusercontent.com/92374656/218030957-dddcc6c4-5970-4e0c-93ad-f5146c7d090d.png)
+
+
+Compléter champs `ip`, `port` et `community`. 
+
+
+![image](https://user-images.githubusercontent.com/92374656/218032969-d97bdb63-b006-451b-bc65-1b001a4e4284.png)
+
+## Installer SNMP sur les machines
+
+
