@@ -46,6 +46,9 @@
   - [Configuration du service postfix](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#Configuration-du-service-postfix)
 
 # [9. Service DNS](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-DNS)
+- [Named.conf](https://github.com/zCargan/reseau-entreprise-A/wiki/File-system#Fichier-named.conf)
+- [db.academox](https://github.com/zCargan/reseau-entreprise-A/wiki/File-system#Fichier-db.academox)
+- [resolv.conf](https://github.com/zCargan/reseau-entreprise-A/wiki/File-system#resolv.conf)
 
 # [10. Documentation File system](https://github.com/zCargan/reseau-entreprise-A/wiki/File-system)
 - [TrueNAS](https://github.com/zCargan/reseau-entreprise-A/wiki/File-system#truenas)
