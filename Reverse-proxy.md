@@ -4,7 +4,8 @@ Le frontend est héberger sur le reverse proxy qui proxyra toutes les requêtes 
 1. Installer Nginx ´sudo apt-get install nginx´
 2. Importer le frontend sur le server dans `/var/www` avec par exemple git. 
 3. Dans `/etc/nginx/sites-enable` rajouter le fichier de configuration nommé "Academox.com" suivant:    
-´´´
+
+```
 upstream backend {
     server 10.0.100.6:5000;
 }
@@ -42,7 +43,7 @@ server {
     server_name _;
     server_name academox.com;
 }
-´´´
+```
 
 ## Mise en place de https
 Pour pouvoir mettre en place une connexion sécurisé nous allons aller chercher un certificat SSL chez "Let's encrypt" et pour nous facilité la vie nous allons installer certbot qui récupèrera les certificats et changera la configuration nginx à notre place.  
