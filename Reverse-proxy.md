@@ -1,6 +1,6 @@
 # Présentation
 Le frontend est héberger sur le reverse proxy qui proxyra toutes les requêtes vers le backend. Pour se faire nous utiliseront nginx qui assurera les deux rôles.
-#" Installation et configuration reverse proxy et host
+## Installation et configuration reverse proxy et host
 1. Installer Nginx ´sudo apt-get install nginx´
 2. Importer le frontend sur le server dans `/var/www` avec par exemple git. 
 3. Dans `/etc/nginx/sites-enable` rajouter le fichier de configuration nommé "Academox.com" suivant:    
