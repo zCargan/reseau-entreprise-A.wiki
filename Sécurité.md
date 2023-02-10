@@ -1,10 +1,10 @@
 # Pfsense 
 1. choisir clavier
-2. zpfs on s'en fout
-3. pas configurer les vlans mtn
+2. zpfs n'est pas important
+3. il ne faut pas configurer les vlans maintenant
 4. aller sur le pfsense
-5. se co admin pfsense
-6. lui mettre une ip 10.0.90.1/24
+5. se connecter en administrateur sur le pfsense
+6. lui mettre une ip (10.0.90.1/24)
 
 # Firewall
 
