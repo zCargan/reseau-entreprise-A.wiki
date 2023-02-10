@@ -28,5 +28,5 @@ POURBAIX	Michaël | 3TL2 |
 SANCKE SQUELIN	Nathan | 3TL2 |
 TIAKO NGOUADJE	Cardin Patson | 3TL1 |
 ## Outils gestionnaire temps/tâches
-- [Clockify](https://app.clockify.me/dashboard)
+- [[Clockify](https://app.clockify.me/dashboard)](https://app.clockify.me/shared/63e609b8f20fb758f2561ebd)
 - [Trello](https://trello.com/invite/reseaudentreprise/ATTI36e0bf29702c06983372417e798d86255FC08A77)
