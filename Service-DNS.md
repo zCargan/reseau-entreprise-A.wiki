@@ -23,7 +23,10 @@ empeche la recursion car ce n'est pas le résolveur
 
 Permet de faire le lien entre les différentes IP et les machines s'y rapportant. Ici par exemple, nous précisons que notre Name Server se trouve sur 193.190.65.83. Vu que nous n'avons qu'une IP publique, toutes les machines auront la même IP publique, c'est à dire la 193.190.65.83.
 
-# resolve.conf
+# resolv.conf
+
+Le fichier /etc/resolv.conf est un fichier texte qui stocke les adresses des serveurs DNS du système.
+Chaque ligne du fichier représente un serveur DNS différent.
 
 ```
 
