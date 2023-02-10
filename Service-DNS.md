@@ -39,5 +39,5 @@ nameserver 127.0.0.1
 
 ![image](https://user-images.githubusercontent.com/64147824/217580937-7db6427f-3409-4c6b-83c2-172459fa35ce.png)
 
-COnfiguration nécessaire à ajouter au domaine afin de préciser l'adresse du Name Server de notre zone. (193.190.83.65)
+Configuration nécessaire à ajouter au domaine afin de préciser l'adresse du Name Server de notre zone. (193.190.83.65)
 
