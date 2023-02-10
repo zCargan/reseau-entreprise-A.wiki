@@ -8,7 +8,7 @@
 7. Rentrez le mot de passe admin précédemment créer.
 8. Aller ensuite dans "réglage du WI-FI" -> "WI-FI et mot de passe" et cochez les deux cases "cacher"
 ![image](https://user-images.githubusercontent.com/62069633/217227491-e9d7aa65-9eba-46a1-aa6b-e46d933398c9.png)
-9. Installer inSSIDer et vérifier quels canaux ne sont pas utilisé où positionné notre WI-FI dessus
+9. Installer inSSIDer et vérifier quels canaux ne sont pas utilisé. Nous décidons ensuite en fonction des canaux les moins utilisé sur quel canal positionné notre WI-FI. Nous utilisons donc le canal 6 en 2.4Ghz car le 5Ghz est déjà bien remplie par l'EPHEC.
 ![image](https://user-images.githubusercontent.com/62069633/217230573-5783a893-5d81-4030-9093-9d6f7a3bd004.png)
 10. Retourner ensuite sur la page de configuration dans "réglage du WI-FI" -> "Canal et bande passante" et sélectionner un canal libre.
 ![image](https://user-images.githubusercontent.com/62069633/217229270-a659f63e-5aee-4019-bc48-50c138f3b9cd.png)
