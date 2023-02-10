@@ -50,7 +50,7 @@
 - [db.academox](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-DNS#Fichier-db.academox)
 - [resolv.conf](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-DNS#resolv.conf)
 
-# [10. Documentation File serveur](https://github.com/zCargan/reseau-entreprise-A/wiki/File-system)
+# [10. Documentation File server](https://github.com/zCargan/reseau-entreprise-A/wiki/File-server)
 - [TrueNAS](https://github.com/zCargan/reseau-entreprise-A/wiki/File-system#truenas)
 - [Installation](https://github.com/zCargan/reseau-entreprise-A/wiki/File-system#installation)
 - [Ajout du FS sur le DC](https://github.com/zCargan/reseau-entreprise-A/wiki/File-system#Ajout-du-FS-sur-le-DC)
