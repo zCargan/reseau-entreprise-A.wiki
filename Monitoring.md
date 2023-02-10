@@ -48,6 +48,37 @@ docker-compose up -d
 Une fois tout ceci fait, nous allons sur l'interface web de la machine (http://10.128.3.21:8000/). Contrairement à la façon de le faire à la main, ici, nous devons juste configurer l'utilisateur.  
 ![Capture d’écran du 2023-01-07 13-24-31](https://user-images.githubusercontent.com/92374656/211150934-5e2d2a78-acb6-40e7-9e07-6353ecc58609.png)  
 
+## Installer SNMP sur les machines
+### Serveur Ubuntu
+installer le service SNMP : 
+```
+apt install snmpd
+```
+
+Éditer le fichier `/etc/snmp/snmpd.conf` et y mettre : 
+
+```
+agentAddress udp:161,udp6:[::1]:161
+```
+
+et changer la `community string` référencer à côté du `rocommunity`.
+
+Enfin, redémarrer le service avec : 
+
+```
+service snmpd restart
+```
+
+### Switch/router Cisco
+En mode de `config` nous avons entré la commande 
+```
+snmp-server community *comunity string* RO
+```
+RO sert à mettre en `Read Only`
+ 
+
+
+
 ## Ajouter une machine à monitorer
 
 Pour ce faire, sur l'interface de LibreNMS, aller dans devices -> add device
@@ -61,6 +92,6 @@ Compléter champs `ip`, `port` et `community`.
 
 ![image](https://user-images.githubusercontent.com/92374656/218032969-d97bdb63-b006-451b-bc65-1b001a4e4284.png)
 
-## Installer SNMP sur les machines
+Les machines sont à présent disponibles sûr dans le menu `Device` de LibreNMS. 
 
-
+![image](https://user-images.githubusercontent.com/92374656/218037584-0500e262-0ed3-4073-932a-003649859876.png)
