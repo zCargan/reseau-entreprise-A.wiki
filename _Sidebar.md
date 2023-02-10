@@ -44,18 +44,16 @@
 
 # [9. Service DNS](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-DNS)
 
-# [10. Domain Controller](https://github.com/zCargan/reseau-entreprise-A/wiki/Domain-Controller)
+# [10. Documentation File system](https://github.com/zCargan/reseau-entreprise-A/wiki/File-system)
 
-# [11. Documentation File system](https://github.com/zCargan/reseau-entreprise-A/wiki/File-system)
-
-# [12. Sécurité](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9)
+# [11. Sécurité](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9)
 
    * [Firewall](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9#firewall)
    * [Installation](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9#instalation)
    * [Règles](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9#r%C3%A8gles)
    1) [Firewall externe](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9#firewall-externe)
    2) [Firewall interne](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9#firewall-interne)
-# [13. Rapport journalier]()
+# [12. Rapport journalier]()
 - [Lundi : 06/02/2023]()
 - [Mardi : 07/02/2023](https://github.com/zCargan/reseau-entreprise-A/files/10702367/07_02_2023_groupe_A.pdf)
 - [Mercredi : 08/02/2023]()
