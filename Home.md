@@ -6,6 +6,16 @@
 
 ## Description du projet
 
+Ce projet s’inscrit dans le cadre du cours réseau d’entreprise en 3TI à l’ephec à Louvain-la-Neuve. Il se déroule du 6 février 2023 au 10 février 2023. 2 groupes ont été formés qui représentent 2 équipes d’une entreprise. 
+
+ 
+
+L’idée du projet est de simuler un travail en équipe dans une entreprise fictive. Nous sommes donc une entreprise de formation en ligne. 
+
+ 
+
+L’idée ici est mettre en place tout le réseau de l’entreprise de A à Z. L’infrastructure réseau doit être mise en place avec des serveurs que l’on nous a mis à disposition. Un site web est aussi mis en place mais le but principal est ici de concevoir, installer, configurer, rendre accessible et protéger réseau de notre entreprise. 
+
 ## Membres du groupe
 
 Nom | Classe| 
