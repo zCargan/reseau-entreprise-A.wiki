@@ -25,9 +25,6 @@ Permet de faire le lien entre les différentes IP et les machines s'y rapportant
 
 # resolv.conf
 
-Le fichier /etc/resolv.conf est un fichier texte qui stocke les adresses des serveurs DNS du système.
-Chaque ligne du fichier représente un serveur DNS différent.
-
 ```
 
 # --- BEGIN PVE ---
@@ -37,6 +34,9 @@ nameserver 127.0.0.1
 # --- END PVE ---
 
 ```
+
+Le fichier /etc/resolv.conf est un fichier texte qui stocke les adresses des serveurs DNS du système.
+Chaque ligne du fichier représente un serveur DNS différent.
 
 # Glue Record
 
