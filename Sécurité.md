@@ -39,12 +39,12 @@ Mise en place du tunnel layer 3 dans le tunnel layer 2
 
 # VPN
 ##conf
-7. server -> config -> edit -> vpn 10.0.89.0 /24
-8. faire un user dans "system" -> "add user"
-11. installer openvpn package system/package manager
+7. server -> config -> edit -> vpn 10.0.89.0 /24 <br>
+8. faire un user dans "system" -> "add user"<br>
+11. installer openvpn package system/package manager<br>
 9. créer un certificat dans wizard open vpn / add certificat  
-cochez tout dans wizard open vpn / firewall rules
-10. récupérer clé ssh system /certificate manager
+cochez tout dans wizard open vpn / firewall rules<br>
+10. récupérer clé ssh system /certificate manager<br>
 
 # Injection XSS
 Vulnérabilité de sécurité qui permet à un attaquant d'injecter de code malveillant dans une page web visitée par un utilisateur.
