@@ -44,3 +44,5 @@ Chaque ligne du fichier représente un serveur DNS différent.
 
 Configuration nécessaire à ajouter au domaine afin de préciser l'adresse du Name Server de notre zone. (193.190.83.65)
 
+# DNSSEC
+
