@@ -24,12 +24,15 @@ empeche la recursion car ce n'est pas le résolveur
 
 # resolve.conf
 
-`# --- BEGIN PVE ---
+```
+
+# --- BEGIN PVE ---
 search academix.com
 nameserver 1.1.1.1
 nameserver 127.0.0.1
 # --- END PVE ---
-`
+
+```
 
 # Glue Record
 
