@@ -47,7 +47,7 @@
 # [10. Documentation File system](https://github.com/zCargan/reseau-entreprise-A/wiki/File-system)
 - [TrueNAS](https://github.com/zCargan/reseau-entreprise-A/wiki/File-system#truenas)
 - [Installation](https://github.com/zCargan/reseau-entreprise-A/wiki/File-system#installation)
-- [Ajout du FS sur le DC](https://github.com/zCargan/reseau-entreprise-A/wiki/File-system#Ajout)
+- [Ajout du FS sur le DC](https://github.com/zCargan/reseau-entreprise-A/wiki/File-system#Ajout-du-FS-sur-le-DC)
 
 # [11. Sécurité](https://github.com/zCargan/reseau-entreprise-A/wiki/S%C3%A9curit%C3%A9)
 
