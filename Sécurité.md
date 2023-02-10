@@ -49,7 +49,7 @@ cochez tout dans wizard open vpn / firewall rules
 # Injection XSS
 Vulnérabilité de sécurité qui permet à un attaquant d'injecter de code malveillant dans une page web visitée par un utilisateur.
 
-Protection ?
+Protection Sequelize
 
 # CORS
 Méthode utilisée par les navigateurs pour déterminer si une requête HTTP peut être effectuée entre deux domaines différents.
