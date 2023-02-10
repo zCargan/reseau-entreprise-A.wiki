@@ -41,6 +41,9 @@
      - [Architecture pour le Web](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#architecture-pour-le-web)<br>
      - [Lien du site](http://academox.com)
 # [8.Service Mail](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Mail)
+  - [Besoins techniques](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#Besoins-techniques)
+  - [Solution installée](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#Solution-installée)
+  - [Configuration du service postfix](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#Configuration-du-service-postfix)
 
 # [9. Service DNS](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-DNS)
 
