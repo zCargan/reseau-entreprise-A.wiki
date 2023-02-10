@@ -34,12 +34,12 @@
 # [7.Service Web](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web)
 
    - [Technologies du site Web](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#technologies-web)
-   1) [Etape de configuration](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#etape-de-configuration-)
+       - [Etape de configuration](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#etape-de-configuration-)
    - [Frontend ](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#frontend-)
    - [Backend](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#backend-) <br>
-   i. [Schéma de la DB](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#sch%C3%A9ma-de-la-db)<br>
-   ii. [Architecture pour le Web](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#architecture-pour-le-web)<br>
-   iii. [Lien du site](http://academox.com)
+       - [Schéma de la DB](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#sch%C3%A9ma-de-la-db)<br>
+       - [Architecture pour le Web](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Web#architecture-pour-le-web)<br>
+       - [Lien du site](http://academox.com)
 # [8.Service Mail](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-Mail)
 
 # [9. Service DNS](https://github.com/zCargan/reseau-entreprise-A/wiki/Service-DNS)
