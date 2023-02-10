@@ -72,5 +72,11 @@ Pour se connecter au serveur, ajouter le dans Windows avec l'explorateur de fich
 
 ![15](https://user-images.githubusercontent.com/64147824/217790632-91af3388-ed7b-4bc8-9bd8-edd9edd85820.png)
 
+## Ajout du `FS` sur le `DC`
+### RDS settings
+![image](https://user-images.githubusercontent.com/92374656/218045120-1be14189-f242-41e9-847e-4cca03e392b4.png)
+### RDS01 user profile sur FS directement connecter au 'file' user
+![image](https://user-images.githubusercontent.com/92374656/218045663-5387efe2-fcaa-4c26-9e98-3f2e5f230feb.png)
+
 
 
